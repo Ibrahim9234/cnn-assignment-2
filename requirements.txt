@@ -1,0 +1,9 @@
+# Colab ships TensorFlow/Keras; pin the exact versions you ran in environment.txt (written by the Part IV notebook).
+tensorflow>=2.16
+numpy
+pandas
+tabulate
+scikit-learn
+matplotlib
+pydot
+nbformat
